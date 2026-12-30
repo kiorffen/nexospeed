@@ -1,0 +1,11 @@
+<svg viewBox="0 0 512 512" width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="116" fill="#1a1f24" />
+  <rect x="12" y="12" width="488" height="488" rx="104" fill="none" stroke="#2d353e" stroke-width="4" />
+  <!-- 下行轨（石板青 accent） -->
+  <path d="M176 128 H220 C232 128 240 136 240 148 V284 H280 C290 284 296 296 288 304 L212 384 C204 392 192 392 184 384 L108 304 C100 296 106 284 116 284 H156 V148 C156 136 164 128 176 128 Z" fill="#5ea6a0" />
+  <!-- 上行轨（主色 primary） -->
+  <path d="M336 384 H292 C280 384 272 376 272 364 V228 H232 C222 228 216 216 224 208 L300 128 C308 120 320 120 328 128 L404 208 C412 216 406 228 396 228 H356 V364 C356 376 348 384 336 384 Z" fill="#e6eaee" />
+  <!-- 哑光锚点 -->
+  <rect x="120" y="128" width="28" height="28" rx="8" fill="#5e6a77" />
+  <rect x="364" y="356" width="28" height="28" rx="8" fill="#5e6a77" />
+</svg>
